@@ -14,14 +14,12 @@ genres:
 - adventure
 - classics
 isbn: 9780020442608
-rating: 
+rating: 5
 pages: 216
 format: paperback
 publish_year: 1952
 date_started: 2025-09-14
-date_completed: 
+date_completed: 2025-10-06
 goodreads_id: 18132
 amazon_link: https://amzn.to/4npzNJa
-
-current: true
 ---
