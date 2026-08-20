@@ -1,8 +1,12 @@
+
+
 ## About
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/cb10d2fb-e6da-4e0f-b469-836702890c53/deploy-status)](https://app.netlify.com/sites/colemanm/deploys)
 
 Coleman McCormick's personal site and weblog. Built with [Jekyll](http://jekyllrb.com "Jekyll") and hosted at [colemanm.org](https://www.colemanm.org "colemanm.org").
+
+Run `npm run watch` to serve the site locally.
 
 ## License
 
