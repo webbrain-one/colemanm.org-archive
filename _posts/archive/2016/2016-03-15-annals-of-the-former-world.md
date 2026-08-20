@@ -13,6 +13,8 @@ tags:
 book-id: mcphee-annals-of-the-former-world
 ---
 
+{% include book-snippet.html book-id="mcphee-annals-of-the-former-world" %}
+
 {% include image.html file="geologic-strata.jpg" description="Strata" caption="no" %}
 
 I majored in geography in college and always liked earth sciences. I dabbled a bit with classes that were related, but not core to geography study &mdash; your basic geology courses and a class in [geodesy](https://en.wikipedia.org/wiki/Geodesy). One of the classes I took called "Geology of the National Parks" had an applied approach to explaining the foundations of geology. Something about hopping from Katmai to Yosemite to the Everglades made me see geology as more than rocks and minerals. I loved the massive scope and scale of the Earth's 4.5 billion years. Normally anything with a magnitude starting with a B or T is intangible (distances in deep space) or minuscule (numbers of molecules in a human body). But when talking about rocks, rivers, continents, strata, sediments &mdash; these things are very tangible and static, at least in passive observation. A year is a long time at the human scale, but a blink on the geologic. When comparing human and geologic timelines, it takes a while for this to sink in.
